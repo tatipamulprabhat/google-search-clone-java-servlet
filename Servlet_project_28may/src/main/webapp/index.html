@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html,
+        body{
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .mainwrapper{
+            
+            display: flex;
+           
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .header{
+            height: 10vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: row;
+            justify-content: right;
+            align-items: center;
+            gap: 20px;
+            margin-right: 20px;
+        }
+        .body{
+             height: 70vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .search{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            background-color: #f1e4e4;
+            border-radius: 30px;
+            height: 10vh;
+            width: 70vw;
+        }
+        .searchbar{
+            height: 10vh;
+            width: 60vw;
+            border: none;
+            outline: none;
+            background-color: #f1e4e4;
+        }
+        .shortcutlogo{
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            font-size: 35px;
+            margin: 10px;
+            background: #8ecdef;
+        }
+        .google{
+            font-size: 150px;
+        }
+        a{
+            text-decoration: none;
+        }
+
+
+    </style>
+
+</head>
+<body>
+
+<form method="get" action="form" class="mainwrapper">
+    
+    
+        <div class="header">
+            <a href="">Gmail</a>
+            <a href="">Images</a>
+            <p>🧪</p>
+            <p>💠</p>
+            <img src="images/luffy.jpg" alt="" class="logoImage" style="height: 40px; width: 40px;">
+        </div>
+
+
+
+        <div class="body">
+            <div>
+            <p class="google">Google</p>
+            </div>
+            <div class="search">
+                <p>🔎</p>
+                <input type="search" placeholder="Search Google or type URL" class="searchbar" name="searchbar">
+                <p>🎙️</p>
+                <p>🖼️</p>
+            </div>
+            <div>
+            <p class="shortcutlogo">➕</p>
+            <p>Add shortcut</p>
+            </div>
+        </div>
+
+
+
+        <div class="footer">
+
+        </div>
+    </form>
+
+</body>
+</html>
